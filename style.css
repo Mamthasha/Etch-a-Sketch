@@ -1,0 +1,18 @@
+#grid{
+    display: grid;
+    grid-template-columns: repeat(16,1fr);
+    grid-template-rows: repeat(16,1fr);
+    border: 1px solid black;
+    width: 600px;
+    height: 600px;
+    
+   
+}
+.gridsquare{
+    border: 1px solid black;
+    box-sizing: border-box;
+    
+}
+.colored{
+    background-color: red;
+}
